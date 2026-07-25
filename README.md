@@ -324,7 +324,7 @@ Dim Date ─── Fact Claims ─── Dim Policy
 
 The complete ETL pipeline is orchestrated using **Databricks Workflows**.
 
-![Workflow](Bronze.png)
+![Workflow](bronze.png)
 
 ## Pipeline Flow
 
