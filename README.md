@@ -369,6 +369,7 @@ Dashboard Dataset
 # 📊 Dashboards
 
 The project includes interactive Databricks dashboards for business reporting.
+![Dashboard](kpis.png)
 
 ### Executive Dashboard
 
