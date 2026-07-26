@@ -1,4 +1,4 @@
-# 🏥 Production-Ready Insurance Lakehouse on Azure Databricks
+# 🏥 Insurance Lakehouse on Azure Databricks
 
 ## 📌 Overview
 
