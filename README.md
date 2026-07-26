@@ -1,4 +1,4 @@
-# 🏥 Insurance Lakehouse on Azure Databricks
+# 🏥 Insurance Lakehouse Platform on Azure Databricks
 
 ## 📌 Overview
 
